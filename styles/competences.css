@@ -1,0 +1,66 @@
+body {
+    background-color: #023859;
+    font-family: Georgia, serif;
+}
+
+.navbar{
+    background: linear-gradient(#2f6f96 ,#023859 );
+    display: flex;
+    border-radius: 10cm; }
+
+.logo{
+    color: aliceblue;
+    font-size: 30px;
+    margin-left: 1cm;
+    margin-top: 3px;
+}
+ul {
+    display: flex;
+    list-style: none;
+    margin-left: 30cm;
+    color: aliceblue;
+    padding: 0;
+}
+
+ul li a {
+    text-decoration: none;
+    color:aliceblue ;
+    padding: 14px 16px;
+}
+
+ul li a:hover {
+    background: linear-gradient(#023859 , #2f6f96 );
+    transform: scale(1.1);
+    transition: 0.5s;
+    border-radius: 20px;
+}
+/**************************************/
+.title{
+    color: aliceblue;
+}
+
+.les_outils{
+    display:inline-flex;
+    margin-top: 2cm;
+    margin-left: 3cm;
+    gap: 2cm;
+    
+}
+
+.les_outils1{
+    display:inline-flex;
+    margin-top: 2cm;
+    margin-left: 3cm;
+    gap: 2cm;
+}
+.langage{
+    width: 12cm;
+    padding: 0.5cm;
+    border-style: solid;
+    border-radius: 10cm;
+    color: aliceblue;
+}
+.langage:hover{
+    transform: scale(1.1);
+    transition: 0.5s;
+}
